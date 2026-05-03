@@ -1,5 +1,19 @@
 # Teen Mental Health Analysis: Identifying Depression Risk Factors in Adolescents
 
+**Author:** Zulpadli Syarif Harahap  
+**Date:** May 2026  
+**Project Type:** Data Analysis Portfolio Project  
+
+## About This Project
+
+This project was developed to demonstrate advanced data analysis skills including:
+- Statistical analysis and hypothesis testing
+- Machine learning model development
+- Interactive dashboard creation
+- Business-focused insights and recommendations
+
+The analysis showcases my ability to transform raw data into actionable insights for real-world stakeholders.
+
 ## Problem Statement
 
 Adolescent depression has become a critical public health concern, with increasing rates of mental health issues among teens aged 13-19. Schools and healthcare providers struggle to identify at-risk students early enough for effective intervention. This project aims to develop a data-driven approach to identify key risk factors and create actionable insights for early detection and prevention strategies.
@@ -140,12 +154,6 @@ Depressed adolescents showed significantly higher levels:
 3. **Predictive Analytics:** Build early warning system for at-risk students
 4. **Mobile Application:** Create user-friendly screening and education tool
 
-## Cara Menjalankan
-```bash
-pip install -r requirements.txt
-jupyter notebook notebooks/01_eda_and_insights.ipynb
-```
-
 ## How to Run This Analysis
 
 ### Prerequisites
@@ -182,4 +190,8 @@ This analysis provides evidence-based insights that can help:
 
 ## Contact & Collaboration
 
-For questions, collaboration opportunities, or implementation support, please contact the analysis team.
+For questions, collaboration opportunities, or implementation support, please contact:
+- **Email:** zulpadliharahap@gmail.com
+- **LinkedIn:** https://www.linkedin.com/in/zulpadli-syarif-harahap-6a4a5a358/
+- **GitHub:** github.com/zulpadlisyar
+
