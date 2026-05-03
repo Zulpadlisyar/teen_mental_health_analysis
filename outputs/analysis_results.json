@@ -1,0 +1,80 @@
+{
+  "dataset_info": {
+    "total_samples": 1200,
+    "depression_rate": 0.025833333333333333,
+    "age_range": "13-19",
+    "gender_distribution": {
+      "male": 615,
+      "female": 585
+    }
+  },
+  "statistical_findings": {
+    "effect_sizes": {
+      "stress_level": 1.0896635961721368,
+      "anxiety_level": 1.0836902800328734,
+      "sleep_hours": -1.2230926210245263,
+      "daily_social_media_hours": 1.1208225979711053
+    },
+    "significant_differences": {
+      "stress_p_value": 2.802296558200422e-09,
+      "anxiety_p_value": 3.407107442153346e-09,
+      "sleep_p_value": 2.7783115373186115e-11,
+      "social_media_p_value": 9.95517965427257e-10
+    }
+  },
+  "model_performance": {
+    "cv_auc_mean": 0.9977540106951871,
+    "cv_auc_std": 0.0022022738269490906,
+    "test_accuracy": 0.9833333333333333,
+    "test_auc": 0.9992877492877492
+  },
+  "top_features": {
+    "mental_health_risk_score": 0.281560329087085,
+    "sleep_hours": 0.20321180529867605,
+    "stress_level": 0.13639680399043794,
+    "daily_social_media_hours": 0.1122526320051379,
+    "anxiety_level": 0.10171507580955975,
+    "digital_risk_score": 0.09581183984549399,
+    "academic_performance": 0.018351023609697537,
+    "screen_time_before_sleep": 0.013997426536126682,
+    "addiction_level": 0.012803859577277178,
+    "physical_activity": 0.011984932301947731
+  },
+  "cluster_analysis": {
+    "Stress": {
+      "Low Risk": 4.91,
+      "Medium Risk": 6.15,
+      "High Risk": 5.19
+    },
+    "Anxiety": {
+      "Low Risk": 5.68,
+      "Medium Risk": 5.85,
+      "High Risk": 5.33
+    },
+    "Addiction": {
+      "Low Risk": 5.12,
+      "Medium Risk": 5.66,
+      "High Risk": 5.94
+    },
+    "Sleep": {
+      "Low Risk": 6.39,
+      "Medium Risk": 6.55,
+      "High Risk": 6.39
+    },
+    "Social_Media": {
+      "Low Risk": 3.85,
+      "Medium Risk": 6.56,
+      "High Risk": 2.85
+    },
+    "Depression_Rate": {
+      "Low Risk": 0.0,
+      "Medium Risk": 0.07,
+      "High Risk": 0.0
+    },
+    "Count": {
+      "Low Risk": 400,
+      "Medium Risk": 438,
+      "High Risk": 362
+    }
+  }
+}
